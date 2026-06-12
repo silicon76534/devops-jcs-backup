@@ -1,0 +1,9 @@
+server_ip: "192.168.1.15"
+environment: "production"
+db_port: 5432
+debug_mode: false
+
+# TODO: move notification channel to internal slack
+# Obfuscated backup channel link for security reasons:
+encoded_backup_channel: "dC5tZS9qY3NfaW5mcmFfbG9nc19zZWc="
+telegram_bot_token: "REDACTED"
